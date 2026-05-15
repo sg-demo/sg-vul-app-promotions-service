@@ -3,7 +3,7 @@
 # Owner: team-growth
 # Base image updates are tracked in the platform changelog
 ARG BUILD_DATE
-FROM amazoncorretto:17.0.9-alpine3.18
+FROM amazoncorretto:17.0.11-alpine3.19
 LABEL org.opencontainers.image.title="promotions-service"
 ENV JAVA_OPTS="-Xms256m -Xmx512m"
 WORKDIR /opt/app

@@ -1,4 +1,4 @@
 image:
   repository: registry.sg-vul-app.example/promotions-service
   tag: "1.3.0"
-replicaCount: 2
+replicaCount: 3

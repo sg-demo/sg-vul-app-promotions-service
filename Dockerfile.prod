@@ -4,7 +4,7 @@
 ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/promotions-service
 ARG APP_VERSION=1.3.0
-FROM --platform=linux/arm64 eclipse-temurin:21.0.2_13-jre-jammy
+FROM --platform=linux/arm64 eclipse-temurin:21-jre
 LABEL org.opencontainers.image.title="promotions-service"
 ENV JAVA_OPTS="-Xms256m -Xmx512m"
 WORKDIR /opt/app
